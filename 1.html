@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GitHub ID Card Generator</title>
+  <link rel="stylesheet" href="1.css">
+</head>
+<body>
+  <div class="app">
+    <h1>GitHub ID Card Generator</h1>
+
+    <div class="input-box">
+      <input type="text" id="username" placeholder="Enter GitHub Username">
+      <button id="generate">Generate Card</button>
+      <p id="error" class="error"></p>
+    </div>
+
+    <div class="id-card" id="card">
+      <div class="header">
+        <img id="avatar" src="" alt="User Photo" class="avatar">
+        <h2 id="name">Name</h2>
+        <p class="school">GitHub Academy</p>
+      </div>
+
+      <div class="details">
+        <p><strong>Username:</strong> <span id="login"></span></p>
+        <p><strong>Email:</strong> <span id="email"></span></p>
+        <p><strong>Location:</strong> <span id="location"></span></p>
+        <p><strong>Company:</strong> <span id="company"></span></p>
+        <p><strong>Public Repos:</strong> <span id="repos"></span></p>
+        <p><strong>Followers:</strong> <span id="followers"></span></p>
+        <p><strong>Following:</strong> <span id="following"></span></p>
+      </div>
+
+      <div class="footer">
+        <p>ID Verified by GitHub • ©2025</p>
+      </div>
+    </div>
+  </div>
+
+  <script src="1.js"></script>
+</body>
+</html>

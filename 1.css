@@ -1,0 +1,97 @@
+body {
+  font-family: 'Poppins', sans-serif;
+  background: #e6ebf5;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  margin: 0;
+}
+
+.app {
+  text-align: center;
+}
+
+h1 {
+  color: #1e3a8a;
+  margin-bottom: 20px;
+}
+
+.input-box {
+  margin-bottom: 20px;
+}
+
+input {
+  padding: 10px;
+  width: 220px;
+  border: 2px solid #1e3a8a;
+  border-radius: 6px;
+  outline: none;
+}
+
+button {
+  background-color: #1e3a8a;
+  color: white;
+  padding: 10px 15px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  margin-left: 10px;
+}
+
+button:hover {
+  background-color: #324bcf;
+}
+
+.error {
+  color: #d90429;
+  font-size: 14px;
+}
+
+.id-card {
+  width: 320px;
+  background: white;
+  border: 3px solid #1e3a8a;
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+  display: none;
+}
+
+.header {
+  text-align: center;
+  border-bottom: 2px solid #1e3a8a;
+  padding-bottom: 10px;
+  margin-bottom: 10px;
+}
+
+.avatar {
+  width: 90px;
+  height: 90px;
+  border-radius: 50%;
+  border: 3px solid #1e3a8a;
+  margin-bottom: 5px;
+}
+
+.school {
+  font-size: 14px;
+  color: #324bcf;
+  margin-top: -5px;
+}
+
+.details {
+  text-align: left;
+  font-size: 15px;
+  margin-top: 10px;
+  line-height: 1.6;
+}
+
+.footer {
+  border-top: 2px solid #1e3a8a;
+  margin-top: 15px;
+  padding-top: 5px;
+  font-size: 12px;
+  color: #555;
+  text-align: center;
+}
